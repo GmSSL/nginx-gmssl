@@ -1,0 +1,12 @@
+# Git metadata and editor files
+.git
+.gitignore
+.github
+
+# Build outputs
+Makefile
+objs/
+
+# Local test runtime and generated files
+gmssl-tests/runtime/
+gmssl-tests/*.dSYM/
